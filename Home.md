@@ -12,7 +12,9 @@ Side-effects (specifically not having referential transparency) make the result 
 Method def even evaluates on call and creates new function every time (new instance of Function1).
 
 `def even: Int => Boolean = _ % 2 == 0`
+
 `even eq even`
+
 `//Boolean = false`
 
 `val even: Int => Boolean = _ % 2 == 0`
